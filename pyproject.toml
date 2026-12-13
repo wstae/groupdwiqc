@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groupdwiqc"
+version = "0.1.0"
+description = "Quality-control checks for group comparisons of diffusion MRI: coverage, registration, head orientation, image quality, covariate overlap and random-label checks of software thresholds"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Woo-Suk Tae" }]
+dependencies = ["numpy", "scipy", "pandas", "nibabel"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+groupdwiqc = "groupdwiqc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["groupdwiqc*"]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# never commit imaging or participant data
+*.nii
+*.nii.gz
+*.bval
+*.bvec
+*.tsv
+*.csv
+qc_out*/

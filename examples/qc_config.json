@@ -1,0 +1,19 @@
+{
+  "participants": "/path/to/bids/participants.tsv",
+  "group_col": "group",
+  "g1": "FM",
+  "g2": "HC",
+  "dwi": "/path/to/bids/{sub}/dwi/{sub}_dwi.nii.gz",
+  "bval": "/path/to/bids/{sub}/dwi/{sub}_dwi.bval",
+  "eddy_prefix": "/path/to/eddy/{sub}/eddy",
+  "eddy_data": "/path/to/eddy/{sub}/eddy.nii.gz",
+  "fa": "/path/to/dtifit/{sub}/dti_FA.nii.gz",
+  "brain_mask": "/path/to/eddy/{sub}/b0_brain_mask.nii.gz",
+  "registered_fa": "/path/to/tbss/stats/all_FA.nii.gz",
+  "registered_each": "/path/to/tbss/FA/{sub}_FA_to_target.nii.gz",
+  "template": "/usr/local/fsl/data/standard/FMRIB58_FA_1mm.nii.gz",
+  "template_scale": 0.0001,
+  "region_masks": {"cerebellum": "/path/to/cerebellum_mask_1mm.nii.gz"},
+  "affine": "/path/to/tbss/FA/{sub}_FA_to_target.mat",
+  "covariates": {"base": ["age", "motion"], "added": ["cesd", "stai_trait"], "measures": []}
+}

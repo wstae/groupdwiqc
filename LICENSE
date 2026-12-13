@@ -1,0 +1,28 @@
+groupdwiqc Academic Use License
+
+Copyright (c) 2026 Woo-Suk Tae. All rights reserved.
+
+Permission is granted, free of charge, to any person or institution to use, copy, modify and run this
+software and its documentation ("the Software") solely for non-commercial academic research and teaching,
+subject to the following conditions:
+
+1. Academic use only. The Software may not be used, in whole or in part, for any commercial purpose,
+   including use in or for a commercial product or service, paid analysis or consulting, or research
+   conducted for or funded by a commercial entity in exchange for rights to the results, without prior
+   written permission from the copyright holder.
+
+2. Attribution. Publications, presentations and other works that use the Software, or results obtained
+   with it, must cite the Software and the accompanying article listed in the README.
+
+3. Redistribution. Copies and modified versions may be shared only for non-commercial academic purposes,
+   must keep this license and the copyright notice, and must state clearly that they have been modified.
+
+4. No clinical use. The Software is a research tool. It is not a medical device and must not be used for
+   diagnosis, treatment or other clinical decisions about individual patients.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+For commercial licensing, contact the copyright holder: woosuk.tae@gmail.com
